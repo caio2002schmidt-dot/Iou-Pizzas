@@ -33,21 +33,29 @@ h1,h2{font-family:'Playfair Display',serif}h1{font-size:clamp(40px,6vw,70px);lin
 .section{padding:74px 0}.light{background:var(--cream);color:var(--ink)}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .cards article{background:#fff;border:1px solid #e7d8bf;padding:25px;border-radius:12px}
-.cards h2{font-size:26px;margin-top:0}.cards p,.faq p{line-height:1.75;color:#5a5148}
+.cards h3{font-size:26px;margin-top:0}.cards p,.faq p{line-height:1.75;color:#5a5148}
 .faq{display:grid;grid-template-columns:1fr 1fr;gap:15px}.faq details{border:1px solid #5b4d3e;padding:20px;border-radius:12px}.faq summary{font-weight:800;cursor:pointer}.faq p{color:#d6c9b9}
 .cta{padding:80px 0;text-align:center;background:radial-gradient(circle at 50% 100%,#713517,#17120e 70%)}
 .cta p{max-width:650px;margin:0 auto 25px;color:#e6d6c6;line-height:1.6}
 footer{padding:30px 0;border-top:1px solid #46392e;color:#b5a697;font-size:13px}
 footer .wrap{display:flex;gap:20px;justify-content:space-between;flex-wrap:wrap}
 @media(max-width:750px){nav a:not(.btn){display:none}.cards,.faq{grid-template-columns:1fr}.hero{min-height:490px}.section{padding:55px 0}}
+
+.mobile-shortcuts { display:none }
+@media(max-width:750px) {
+  nav.mobile-shortcuts { display:flex; justify-content:center; flex-wrap:wrap; gap:0 14px; background:#191510 }
+  nav.mobile-shortcuts a { display:inline-flex; align-items:center; min-height:44px; color:#fff5e4; font-size:14px }
+}
+
 </style>
 </head>
 <body><header class="wrap"><a href="./" aria-label="Voltar à página inicial da IOU Pizzas"><img src="assets/Mascote%20de%20Pizza%20iou%20Pizzas.png" alt="IOU Pizzas" width="76" height="76"></a><nav aria-label="Navegação"><a href="./#como-funciona">Como funciona</a><a href="./#pacotes">Pacotes</a><a href="./#sabores">Cardápio</a><a class="btn" href="https://wa.me/5551998819189?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20de%20pizzas%20para%20confraterniza%C3%A7%C3%B5es%20e%20empresas." target="_blank" rel="noopener noreferrer">Pedir orçamento</a></nav></header>
+<nav class="mobile-shortcuts" aria-label="Atalhos do site"><a href="./#pacotes">Pacotes</a><a href="./#sabores">Cardápio</a><a href="./#ocasioes">Eventos</a><a href="./#duvidas">Dúvidas</a></nav>
 <main>
-<section class="hero"><div class="wrap"><div class="bread"><a href="./">Início</a> / Pizzas para confraternizações e empresas</div><div class="kicker">IOU Pizzas · Canela e região</div><h1>Pizzas para confraternizações e empresas</h1><p class="lead">Reúna sua equipe em uma confraternização gostosa e sem complicação, com rodízio de pizzas no local do evento.</p><a class="btn" href="https://wa.me/5551998819189?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20de%20pizzas%20para%20confraterniza%C3%A7%C3%B5es%20e%20empresas." target="_blank" rel="noopener noreferrer">Solicitar orçamento pelo WhatsApp →</a></div></section>
-<section class="section light"><div class="wrap"><h2>Seu evento com o cuidado da IOU</h2><div class="cards"><article><h2>Praticidade para organizar</h2><p>Um serviço com equipe e equipamentos próprios para deixar a confraternização focada nos convidados.</p></article>
-<article><h2>Pacotes para grupos</h2><p>Há alternativas com pizzas salgadas, doces, refrigerantes, água, serviço de bebidas e chope, conforme contratação.</p></article>
-<article><h2>Atendimento regional</h2><p>A IOU atende eventos em Canela e cidades próximas. O deslocamento e a estrutura são avaliados no orçamento.</p></article></div></div></section>
+<section class="hero"><div class="wrap"><div class="bread"><a href="./">Início</a> / Pizzas para confraternizações e empresas</div><div class="kicker">IOU Pizzas · Canela e região</div><h1>Pizzas para confraternizações e empresas</h1><p class="lead">Reúna sua equipe em uma confraternização gostosa e sem complicação, com rodízio de pizzas no local do evento.</p><a class="btn" href="https://wa.me/5551998819189?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20de%20pizzas%20para%20confraterniza%C3%A7%C3%B5es%20e%20empresas." target="_blank" rel="noopener noreferrer">Solicitar orçamento pelo WhatsApp →</a><p><a href="./#pacotes">Ver pacotes a partir de R$ 39,90 por pessoa</a></p></div></section>
+<section class="section light"><div class="wrap"><h2>Seu evento com o cuidado da IOU</h2><div class="cards"><article><h3>Praticidade para organizar</h3><p>Um serviço com equipe e equipamentos próprios para deixar a confraternização focada nos convidados.</p></article>
+<article><h3>Pacotes para grupos</h3><p>Há alternativas com pizzas salgadas, doces, refrigerantes, água, serviço de bebidas e chope, conforme contratação.</p></article>
+<article><h3>Atendimento regional</h3><p>A IOU atende eventos em Canela e cidades próximas. O deslocamento e a estrutura são avaliados no orçamento.</p></article></div></div></section>
 <section class="section"><div class="wrap"><h2>Perguntas frequentes</h2><div class="faq"><details><summary>É possível solicitar uma proposta para a empresa?</summary><p>Sim. Envie data, endereço e estimativa de participantes pelo WhatsApp para orçamento.</p></details>
 <details><summary>Existe opção com bebidas?</summary><p>Sim, há pacotes com água e refrigerantes e outras opções com serviço de bebidas, conforme disponibilidade e contrato.</p></details>
 <details><summary>Como funciona o rodízio?</summary><p>A equipe assa e serve as pizzas durante o período de três horas combinado para o evento.</p></details></div></div></section>
